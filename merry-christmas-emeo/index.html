@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b25">
+<title>Merry Christmas — Chúc emeo hẹ hẹ hẹ</title>
+<style>
+:root{--gold:#ffe2a1;--cream:#fff7e7;--red:#d84b56}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,serif;color:var(--cream)}
+body{min-height:100svh;display:grid;place-items:center;overflow-x:hidden;padding:22px 14px;background:radial-gradient(ellipse at 50% 20%,#20505b,#0b2935 55%,#030e17)}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.card{position:relative;z-index:2;width:min(100%,720px);padding:clamp(24px,5vw,48px);text-align:center;border:1px solid #ffe2a177;border-radius:28px;background:linear-gradient(155deg,#113b48ed,#061b27f2);box-shadow:0 25px 90px #0008;overflow:hidden}
+.tag{font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{margin:14px 0 8px;font-size:clamp(38px,9vw,68px);font-weight:500;line-height:1;color:#fff0c9;text-shadow:0 0 25px #ffe2a155}
+.lead{margin:0;color:#c6ded8;font:13px Arial,sans-serif;letter-spacing:.13em}
+.scene{height:280px;position:relative;max-width:420px;margin:14px auto 2px}
+.moon{position:absolute;top:20px;right:12%;width:62px;height:62px;border-radius:50%;background:#fff0c4;box-shadow:0 0 38px #fff0c455}
+.tree{position:absolute;left:50%;bottom:8px;width:210px;height:245px;transform:translateX(-50%)}
+.tier{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid #268261}
+.t1{top:20px;--w:42px;--h:70px}.t2{top:66px;--w:68px;--h:90px;border-bottom-color:#1d7258}.t3{top:118px;--w:94px;--h:105px;border-bottom-color:#155b49}
+.trunk{position:absolute;bottom:0;left:calc(50% - 11px);width:22px;height:42px;background:#94613b;border-radius:3px}
+.star{position:absolute;left:calc(50% - 14px);top:0;color:#ffe39a;font-size:30px;text-shadow:0 0 18px #ffe39a;animation:twinkle 1.7s infinite alternate}
+.ball{position:absolute;width:11px;height:11px;border-radius:50%;background:#ffd77b;box-shadow:0 0 12px #ffd77b}
+.b1{left:72px;top:101px}.b2{left:132px;top:145px;background:#ff707a}.b3{left:60px;top:174px}.b4{left:150px;top:205px;background:#ff707a}.b5{left:108px;top:133px}
+.gift{position:absolute;left:calc(50% + 105px);bottom:24px;width:76px;height:68px;cursor:pointer;filter:drop-shadow(0 7px 7px #0007);transition:.25s}
+.gift:hover{transform:translateY(-8px) rotate(-5deg)}
+.box{position:absolute;bottom:0;width:76px;height:49px;background:linear-gradient(135deg,#f36b70,#ad263d);border-radius:4px}
+.lid{position:absolute;top:10px;left:-5px;width:86px;height:16px;background:#ff9290;border-radius:4px}
+.ribbon{position:absolute;top:10px;left:33px;width:10px;height:49px;background:#ffe2a1}
+.bow{position:absolute;top:-2px;left:27px;width:21px;height:15px;border:5px solid #ffe2a1;border-radius:100% 0 100% 0;transform:rotate(28deg)}
+.bow:after{content:'';position:absolute;left:7px;top:-7px;width:19px;height:14px;border:5px solid #ffe2a1;border-radius:0 100% 0 100%;transform:rotate(55deg)}
+.hint{position:absolute;bottom:0;left:50%;transform:translateX(-50%);white-space:nowrap;font:11px Arial,sans-serif;letter-spacing:.12em;color:#d6e5dc}
+.message{max-height:0;opacity:0;overflow:hidden;transform:translateY(10px);transition:max-height .8s,opacity .6s,transform .6s}
+.message.show{max-height:230px;opacity:1;transform:none}
+.message h2{margin:8px 0 10px;color:var(--gold);font-size:clamp(25px,6vw,38px);font-weight:500}
+.message p{max-width:480px;margin:auto;color:#e5eee8;font:15px/1.8 Arial,sans-serif}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+button{border:1px solid #ffe2a1b8;border-radius:99px;padding:12px 19px;background:#ffe2a11a;color:#fff0cf;font:12px Arial,sans-serif;letter-spacing:.07em;cursor:pointer}
+button:active{transform:scale(.97)}
+.footer{margin-top:26px;color:#cadbd26e;font:10px Arial,sans-serif;letter-spacing:.16em}
+@keyframes twinkle{to{transform:scale(1.2) rotate(8deg);opacity:.75}}
+@media(max-width:430px){.scene{height:250px}.tree{transform:translateX(-50%) scale(.88);transform-origin:bottom center}.gift{left:calc(50% + 78px);transform:scale(.88)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main class="card">
+ <div class="tag">A little Christmas surprise</div>
+ <h1>Merry Christmas</h1>
+ <p class="lead">A LITTLE MAGIC, JUST FOR YOU</p>
+ <section class="scene" aria-label="Cây thông Noel và hộp quà">
+  <div class="moon"></div>
+  <div class="tree"><div class="star">★</div><div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div><div class="trunk"></div><i class="ball b1"></i><i class="ball b2"></i><i class="ball b3"></i><i class="ball b4"></i><i class="ball b5"></i></div>
+  <div class="gift" id="gift" role="button" tabindex="0" aria-label="Mở hộp quà"><div class="box"></div><div class="ribbon"></div><div class="lid"></div><div class="bow"></div></div>
+  <div class="hint">CHẠM VÀO HỘP QUÀ ĐỂ MỞ ✨</div>
+ </section>
+ <section class="message" id="message" aria-live="polite"><h2>Chúc emeo hẹ hẹ hẹ ❤️</h2><p>Chúc em một mùa Giáng Sinh thật vui vẻ, ấm áp và ngập tràn những điều dễ thương. Mong mọi điều tốt lành sẽ đến với em nhé!</p></section>
+ <div class="actions"><button id="openBtn">MỞ LỜI CHÚC</button><button id="musicBtn" aria-pressed="false">♫ BẬT NHẠC CHUÔNG</button></div>
+ <div class="footer">MADE WITH A LITTLE CHRISTMAS MAGIC · 25.12.2026</div>
+</main>
+<script>
+(()=>{const c=document.getElementById('snow'),x=c.getContext('2d');let w,h,d,flakes=[];function size(){d=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;c.style.width=w+'px';c.style.height=h+'px';x.setTransform(d,0,0,d,0,0);flakes=Array.from({length:Math.min(120,Math.floor(w/6))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+.5,v:Math.random()*1.1+.35,a:Math.random()*.6+.25}))}function snow(){x.clearRect(0,0,w,h);x.fillStyle='#fff';for(const f of flakes){x.globalAlpha=f.a;x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();f.y+=f.v;f.x+=Math.sin(f.y/35)*.3;if(f.y>h+4){f.y=-4;f.x=Math.random()*w}}x.globalAlpha=1;requestAnimationFrame(snow)}addEventListener('resize',size);size();snow();const msg=document.getElementById('message');function openGift(){msg.classList.add('show');document.getElementById('gift').style.transform='translateY(-10px) rotate(-8deg)';document.getElementById('openBtn').textContent='LỜI CHÚC ĐÃ MỞ ♥';for(let i=0;i<18;i++){let s=document.createElement('span');s.textContent=['✦','♥','✧'][i%3];s.style.cssText='position:absolute;left:'+(12+Math.random()*76)+'%;top:'+(36+Math.random()*38)+'%;color:#ffe2a1;font-size:'+(12+Math.random()*13)+'px;animation:twinkle 1s ease-out';document.querySelector('.card').appendChild(s);setTimeout(()=>s.remove(),1300)}}document.getElementById('gift').addEventListener('click',openGift);document.getElementById('gift').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});document.getElementById('openBtn').addEventListener('click',openGift);let audio=null,timer=null,playing=false,i=0;const notes=[659.25,783.99,987.77,783.99,880,1046.5,880,783.99,659.25,587.33,659.25,783.99];function bell(freq){if(!audio)audio=new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();let now=audio.currentTime,o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,now);g.gain.exponentialRampToValueAtTime(.07,now+.02);g.gain.exponentialRampToValueAtTime(.0001,now+.7);o.connect(g);g.connect(audio.destination);o.start(now);o.stop(now+.72)}const mb=document.getElementById('musicBtn');mb.addEventListener('click',()=>{playing=!playing;mb.setAttribute('aria-pressed',String(playing));mb.textContent=playing?'♫ TẮT NHẠC CHUÔNG':'♫ BẬT NHẠC CHUÔNG';if(playing){bell(notes[i++%notes.length]);timer=setInterval(()=>bell(notes[i++%notes.length]),430)}else{clearInterval(timer);timer=null}})})();
+</script>
+</body>
+</html>
